@@ -1,0 +1,19 @@
+{
+  "name": "school-emblem-video",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "remotion": "4.0.541",
+    "@remotion/cli": "4.0.541",
+    "react": "19",
+    "react-dom": "19",
+    "typescript": "5.9.3",
+    "@types/react": "19",
+    "@types/react-dom": "19"
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "studio": "remotion studio src/index.tsx",
+    "render": "remotion render src/index.tsx School output/film.mp4 --crf=15"
+  }
+}
