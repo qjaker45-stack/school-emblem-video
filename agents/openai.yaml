@@ -1,0 +1,4 @@
+interface:
+  display_name: "学校校徽视频skill"
+  short_description: "只给校名，自动从官网取材，制作校园实景描线与校门落字校徽动画"
+  default_prompt: "请用 $school-emblem-video 为我指定的学校制作江南大学最终版风格的校徽视频。"
